@@ -15,7 +15,7 @@ export const MOVES_BY_TYPE: Record<string, readonly string[]> = {
   "GLITCH": ["Lag_switch", "File_Corruption", "Null_Pointer"],
   "CRYO": ["Chill", "Frostbite", "Brain Freeze"],
   "SCRAP": ["Swipe", "Junk Throw", "a Steel Chair"],
-  "STRAY": ["Shiv", "Body Check", "Say Uncle."],
+  "STRAY": ["Shiv", "Body Check", "Say Uncle"],
 }
 
 /** Every move, for anything that does not care about type. */
